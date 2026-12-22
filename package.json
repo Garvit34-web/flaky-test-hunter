@@ -1,0 +1,23 @@
+{
+  "name": "omega-flaky-fixer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Unattended flaky-test fixer built on @future-agi/omega-core",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "start": "node src/cli.ts"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "typescript": "^5.9.0"
+  }
+}
